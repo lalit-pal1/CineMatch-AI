@@ -1,0 +1,37 @@
+# Virtual environments
+.venv/
+cinematch-env/
+venv/
+env/
+ENV/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebooks & Checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+notebooks/
+
+# Internal sandbox & runtime caches
+.surprise_data/
+.ipython/
+.jupyter/
+.local/
+
+# Evaluation reports & generator scripts (Streamlit production deployment)
+report/
+generate_charts.py
+
+# Raw dataset zip archives
+data/*.zip
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
